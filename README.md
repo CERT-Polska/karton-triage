@@ -95,3 +95,5 @@ for the full flow (keypair generation, JWKS for the Gateway, token placement in 
 
 **Network:** apart from the Karton backend itself, the only outgoing connection this
 service makes is to the Triage API ([documentation](https://tria.ge/docs)).
+
+<img width="1920" height="428" alt="image" src="https://github.com/user-attachments/assets/d0d4e35f-8914-4322-b438-0ff6061c428a" />
