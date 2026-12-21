@@ -2,10 +2,10 @@ name: Build and push docker images
 on:
   push:
     branches:
-    - master
+    - main
   pull_request:
     branches:
-    - master
+    - main
 jobs:
   build_core:
     name: Build image
